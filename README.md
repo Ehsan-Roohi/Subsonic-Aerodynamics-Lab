@@ -4,23 +4,27 @@ A program for a course on low-speed aerodynamics. It runs in the browser. Every 
 
 **Open it:** https://ehsan-roohi.github.io/Subsonic-Aerodynamics-Lab/
 
-To use it without a connection, save `index.html` (one file, 0.8 MB) and open it with a double click.
+To use it without a connection, save `index.html` (one file, 1.2 MB) and open it with a double click.
 
 ## Chapters
 
-| Part | Chapters |
-|---|---|
-| Basic laws | 1 Mass, momentum and drag; 2 Bernoulli and Pitot tube |
-| Plane potential flow | 3 Stream function and potential; 4 Flow builder; 5 Cylinder and circulation |
-| Airfoils | 6 Source panels; 7 Thin-airfoil theory; 8 Airfoil panels |
-| Finite wings | 9 Vortex lines and downwash; 10 Lifting line; 11 Vortex lattice; 12 3-D panel method |
-| Is it right? | 13 Verification |
+| Part | Chapters | CFD |
+|---|---|---|
+| Basic laws | 1 Mass, momentum and drag; 2 Bernoulli and Pitot tube | 1 |
+| Plane potential flow | 3 Stream function and potential; 4 Flow builder; 5 Cylinder and circulation | 5 |
+| Airfoils | 6 Source panels; 7 Thin-airfoil theory; 8 Airfoil panels | 6, 7, 8 |
+| Finite wings | 9 Vortex lines and downwash; 10 Lifting line; 11 Vortex lattice; 12 3-D panel method | |
+| Is it right? | 13 Verification | |
 
-Every chapter has a lesson and questions with new numbers each time. Chapters 1 to 12 also have tasks that the program checks. "Report" prints a case, and "Copy link" gives an address that opens exactly the same case.
+Every chapter has a lesson and questions with new numbers each time. Chapters 1 to 12 also have tasks that the program checks, and a page "Equations" with all relations of the calculation and the numbers of the case on the screen. "Report" prints a case, and "Copy link" gives an address that opens exactly the same case.
+
+## CFD
+
+Five chapters have a switch "Theory / CFD". CFD solves the plane flow at low speed on a mesh round the body: without friction, laminar, or turbulent with the model of Spalart and Allmaras (1994). The cylinder also has a solver in time that shows the vortex street and the turning cylinder. Choose a mesh and press "Run CFD"; a run takes some seconds.
 
 ## Limits
 
-The potential-flow chapters treat air as incompressible and without friction. They give pressure, lift, moment and induced drag. They do not give friction drag, separation or stall. The last chapter compares the solvers with exact solutions and published numbers; it computes these comparisons again whenever it is opened.
+The potential-flow chapters treat air as incompressible and without friction. They give pressure, lift, moment and induced drag, but no friction drag, separation or stall. CFD adds these for plane flow. The place where the boundary layer becomes turbulent is estimated or given by the user; the model does not predict it. Near stall and beyond, a steady plane computation is only a rough guide. The last chapter compares all solvers with exact solutions and published numbers.
 
 ## Fonts
 
